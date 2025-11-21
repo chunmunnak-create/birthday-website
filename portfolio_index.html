@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preeti's Birthday Project Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka+One&display=swap" rel="stylesheet">
+    <style>
+        /* --- General Aesthetic --- */
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: 'Fredoka One', sans-serif;
+            background: linear-gradient(135deg, #f8f0ff 0%, #ffc0cb 100%); /* Soft gradient */
+            color: #333;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* --- Main Container (The Showcase Board) --- */
+        .showcase-board {
+            width: 90%;
+            max-width: 800px;
+            background: #ffffff;
+            padding: 40px;
+            border: 8px solid #7b1fa2; /* Deep Purple Border */
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            animation: bounceIn 1s ease-out;
+        }
+
+        /* --- Header --- */
+        h1 {
+            font-family: 'Bangers', cursive;
+            font-size: 3.5em;
+            color: #ff69b4; /* Hot Pink */
+            text-shadow: 3px 3px 0px #7b1fa2;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+        p.subtitle {
+            font-size: 1.2em;
+            color: #880e4f;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #ffc0cb;
+            padding-bottom: 10px;
+        }
+
+        /* --- Project List Grid --- */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* --- Individual Project Link Cards --- */
+        .project-card {
+            background-color: #fff0f5; /* Pastel Pink background */
+            border: 3px solid #ff1493; /* Neon Pink outline */
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: #333;
+            display: block;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 5px 5px 0px #a0c4ff; /* Blue Blocky Shadow */
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 8px 8px 0px #a0c4ff;
+            background-color: #ffc0cb; /* Slightly darker pink on hover */
+        }
+
+        .project-card h3 {
+            font-size: 1.5em;
+            color: #7b1fa2; /* Purple */
+            margin-top: 0;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 0px #fff;
+        }
+
+        .project-card p {
+            font-size: 0.9em;
+            color: #880e4f;
+            margin: 0;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #ff69b4;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-size: 0.8em;
+            margin-top: 10px;
+        }
+
+        /* --- Keyframes for Entry Animation --- */
+        @keyframes bounceIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            60% { transform: scale(1.05); opacity: 1; }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="showcase-board">
+        <header>
+            <h1>WELCOME TO THE PREETI-VERSE!</h1>
+            <p class="subtitle">Select your dimension of birthday chaos below. (Four attempts to slay.)</p>
+        </header>
+
+        <div class="project-grid">
+            
+            <!-- Project 1: THE ROBlox LOBBY -->
+            <a href="roblox_birthday_lobby.html" class="project-card">
+                <h3>🎮 The Chaotic Game Lobby</h3>
+                <p>Roblox-themed site full of savage stats and button smashing.</p>
+                <span class="tag">Roblox-Core</span>
+                <span class="tag">Savage</span>
+            </a>
+
+            <!-- Project 2: THE PREETI TIMES (NEWSPAPER) -->
+            <a href="preeti_times.html" class="project-card">
+                <h3>📰 The Preeti Times</h3>
+                <p>Newspaper-style front page reporting on drama and bestie goals.</p>
+                <span class="tag">Aesthetic</span>
+                <span class="tag">Dramatic</span>
+            </a>
+
+            <!-- Project 3: PREETI OS (SYSTEM UI) -->
+            <a href="preeti_os.html" class="project-card">
+                <h3>💻 PREETI OS</h3>
+                <p>Minimalist tech interface with error messages and system warnings.</p>
+                <span class="tag">Minimal</span>
+                <span class="tag">Tech-Style</span>
+            </a>
+
+            <!-- Project 4: ORIGINAL PROJECT -->
+            <a href="original_project.html" class="project-card">
+                <h3>✨ The Dreamy Aesthetic</h3>
+                <p>Your first, original, heartfelt, and beautiful birthday website attempt.</p>
+                <span class="tag">Heartfelt</span>
+                <span class="tag">Original</span>
+            </a>
+        </div>
+        
+        <p style="margin-top: 40px; font-size: 1em; color: #7b1fa2;">Select any link to teleport to that birthday dimension!</p>
+    </div>
+
+</body>
+</html>
